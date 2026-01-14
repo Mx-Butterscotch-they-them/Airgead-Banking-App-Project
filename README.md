@@ -1,0 +1,2 @@
+# Airgead Banking App Project
+A banking app designed to allow users to set the initial investment amount, a monthly deposit, annual interest (compounded),  and number of years for the investment. There is also an option to display two reports of year-end balances and year-end interest  with/without additional monthly deposits made. User can test different monthly deposit amounts, interest rates, and lengths of  time to find out how increases and decreases impact their investment growth.
